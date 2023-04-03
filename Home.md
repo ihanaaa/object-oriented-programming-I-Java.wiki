@@ -1,3 +1,3 @@
 ## Welcome to the object-oriented-programming-I-Java wiki!
 
-This is the place where every assignment will be explained.
+This is where every assignment will be explained more in detail.
